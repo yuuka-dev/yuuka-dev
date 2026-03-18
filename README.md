@@ -1,5 +1,5 @@
 
-# Hi, I'm Yuka 👋
+# Hi, I'm Yumeno Yuuka 👋
 
 I work across cloud, web, mobile, and embedded systems.  
 My focus is on building practical tools, automation, and high‑reliability systems.
