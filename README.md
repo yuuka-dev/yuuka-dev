@@ -1,16 +1,55 @@
-## Hi there 👋
 
-<!--
-**yuuka-dev/yuuka-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Yuka 👋
 
-Here are some ideas to get you started:
+I work across cloud, web, mobile, and embedded systems.  
+My focus is on building practical tools, automation, and high‑reliability systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌐 About Me
+- Multi‑domain engineer with experience in backend, mobile, and embedded development  
+- Strong background in device‑level real‑time control and synchronization logic  
+- Passionate about automation, productivity tooling, and OSS contribution  
+
+---
+
+## 🛠 Tech Stack
+
+### 🔹 Backend / Cloud
+- **C#, .NET / ASP.NET Core**
+- REST API design, backend architecture
+- **Microsoft 365 / Entra ID / Intune** administration & automation
+- Azure fundamentals and identity workflows
+
+### 🔹 Mobile Development
+- **Android** (Java/Kotlin)
+- **iOS** (Swift)
+
+### 🔹 Web / Frontend
+- HTML / CSS / TypeScript
+- React basics / Next.js
+- Astro for static sites
+
+### 🔹 Python
+- Scripting, automation tools, data processing
+- FastAPI / simple backend utilities
+
+### 🔹 Embedded / Real‑Time Systems
+- Interrupt‑based embedded system design  
+- **Event‑Flag synchronization (AND/OR conditions, μITRON‑style)**  
+- Renesas **M16C/62P**, HEW + E8a emulator  
+- Low‑resource, no‑RTOS environments
+
+### 🔹 Dev Tools
+- Git / GitHub
+- Visual Studio / VS Code
+- PowerShell automation
+- Linux basics
+
+---
+
+## 📌 Current Interests
+- Static site tools (Astro, Next.js)  
+- Lightweight calculators & productivity tools  
+- M365 automation  
+
+## 📫 Contact
+https://x.com/yuuka_overdose
