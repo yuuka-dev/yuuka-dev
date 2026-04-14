@@ -1,12 +1,11 @@
 
-# Hi, I'm Yumeno Yuuka 👋
+# Hi, I'm yuuka-dev
 
 ## About Me
 
 ## 🌐 About Me
 - 🔭 現在は **[Obatlog]** を中心に開発しています  
-- 🌱 **[Webアプリ・Azure]** を中心に学んでいます 
-- 💼 **[SIer]** として活動しています  
+- 🌱 **[Webアプリ・Azure]** を中心に学んでいます
 
 ## 🛠 Tech Stack
 
