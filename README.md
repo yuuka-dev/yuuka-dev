@@ -4,8 +4,7 @@
 ## About Me
 
 ## 🌐 About Me
-- 🔭 現在は **[Obatlog]** を中心に開発しています  
-- 🌱 **[Webアプリ・Azure]** を中心に学んでいます
+- 🔭 現在は **[ClaudeCode Ultra]** で遊んでます  
 
 ## 🛠 Tech Stack
 
